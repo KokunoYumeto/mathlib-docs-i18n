@@ -39,6 +39,6 @@ mathlib, Lean, leanprover-community, or upstream authors is claimed or implied."
 
 ## Rights
 
-Translated upstream documentation keeps the Apache 2.0 notices and attribution of its source. The repository's own
-translation prose and code are offered under the Apache License 2.0, and its own factual metadata and schemas are
-also dedicated to the public domain under CC0 1.0; see [LICENSE](LICENSE) and [RIGHTS.md](RIGHTS.md).
+The repository's own code, metadata and schemas were produced by AI and are dedicated to the public domain under
+CC0 1.0. Translated upstream documentation is derived from Apache 2.0 text and keeps that licence, with the notices and
+attribution of its source; see [LICENSE](LICENSE) and [RIGHTS.md](RIGHTS.md).

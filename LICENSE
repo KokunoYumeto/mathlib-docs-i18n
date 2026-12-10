@@ -1,13 +1,16 @@
-Repository-owned translation prose and executable code are offered under the
-Apache License, Version 2.0 (SPDX: Apache-2.0).
+The repository's own code, factual control metadata and JSON schemas were
+produced by AI. They have no human author and, in our understanding, are not
+protected by copyright; where any right exists nonetheless, it is dedicated to
+the public domain under CC0 1.0 Universal (SPDX: CC0-1.0). This covers every
+version of these files in this repository, including versions that name the
+Apache License for them.
 
-Repository-owned factual control metadata and schemas are additionally
-dedicated to the public domain under CC0 1.0 Universal (SPDX: CC0-1.0).
+Translated documentation of mathlib4 and Mathematics in Lean is derived from
+upstream text under the Apache License, Version 2.0 (SPDX: Apache-2.0). It keeps
+that licence, with the upstream notices and attribution.
 
-These grants apply only to rights controlled by contributors to this repository
-and do not relicense third-party material.
+These statements do not relicense third-party material.
 
 Full legal texts:
-https://www.apache.org/licenses/LICENSE-2.0
 https://creativecommons.org/publicdomain/zero/1.0/legalcode
-
+https://www.apache.org/licenses/LICENSE-2.0
